@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>크리스마스(12/25·26) 리포트 · 휴양림 예약 분석</title>
+  <meta name="description" content="2026년 12월 25일(금)·26일(토) 휴양림 예약 변경 및 대기 전환 복귀 분석" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="hero hero-compact">
+      <div class="hero-eyebrow">별도 분석 · 2026년 12월 25일(금) · 26일(토) 숙박분</div>
+      <h1>크리스마스 예약 변경 분석</h1>
+      <p>
+        무의도와 수락휴에서 25일 숙박분은 12회, 26일 숙박분은 17회 예약완료에서 대기로 바뀌었습니다.
+        <strong>12월 21일 이후 관측한 5회는 모두 26일 숙박분</strong>이었습니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="weekend.html">주말 리포트 보기</a>
+        <a class="btn btn-ghost" href="reports/2026-12-22-christmas.md" target="_blank" rel="noopener">마크다운 원본 보기</a>
+      </div>
+    </section>
+
+    <div class="callout warn" id="xmas-note"></div>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>휴양림 · 숙박일별 대기 전환 요약</h2>
+          <p class="section-desc">2026년 12월 22일 오전 스냅샷 기준</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>휴양림</th>
+              <th>숙박일</th>
+              <th class="num">대기 전환</th>
+              <th class="num">예약완료 복귀</th>
+              <th class="num">복귀까지 중앙값</th>
+            </tr>
+          </thead>
+          <tbody id="xmas-summary-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>12월 21일 이후 대기 전환 내역</h2>
+          <p class="section-desc">모두 12월 26일(토) 숙박분이며 마지막 관측 상태는 예약완료였습니다.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>휴양림</th>
+              <th>객실</th>
+              <th>대기 관측</th>
+              <th>예약완료 관측</th>
+              <th class="num">경과</th>
+            </tr>
+          </thead>
+          <tbody id="xmas-recent-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>휴양림별 관찰 내용</h2>
+        </div>
+      </div>
+      <div class="three-col" id="xmas-forest-notes"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>집계 방법과 한계</h2>
+        </div>
+      </div>
+      <ul class="notes-list" id="xmas-method-notes"></ul>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>ForestApp.initChristmasPage();</script>
+</body>
+</html>
