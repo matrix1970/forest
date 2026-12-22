@@ -1,0 +1,9 @@
+# Only the redirects should be published. Logs are read via GitHub raw, not Pages.
+exclude:
+  - assets
+  - reports
+  - reservation-monitor.py
+  - 무의도
+  - 수락휴
+  - 용인자연휴양림
+  - testsite
